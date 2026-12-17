@@ -1,8 +1,8 @@
 export const salon = {
   name: "F-6 Spa & Saloon",
   tagline: "Premium Beauty & Grooming Services",
-  phone: "+92 371 5489631",
-  whatsapp: "+923715489631",
+  phone: "0310 8197685",
+  whatsapp: "923108197685",
   address: "F-6, Islamabad, Pakistan",
   googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=F-6+Islamabad+Pakistan",
   instagram: "https://instagram.com/f6spa.saloon",
