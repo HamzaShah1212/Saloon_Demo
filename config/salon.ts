@@ -1,5 +1,5 @@
 export const salon = {
-  name: "F-6 Spa & Saloon",
+  name: "Glow Beauty Salon",
   tagline: "Premium Beauty & Grooming Services",
   phone: "0310 8197685",
   whatsapp: "923108197685",

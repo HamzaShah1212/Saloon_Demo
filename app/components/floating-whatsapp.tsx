@@ -5,7 +5,7 @@ import { salon } from "@/config/salon"
 export function FloatingWhatsApp() {
   return (
     <a
-      href={`https://wa.me/${salon.whatsapp}?text=${encodeURIComponent("Hello F-6 Spa & Saloon, I’m interested in your services")}`}
+      href={`https://wa.me/${salon.whatsapp}?text=${encodeURIComponent(`Hello ${salon.name}, I’m interested in your services`)}`}
       className="fixed bottom-6 right-6 z-50 flex items-center gap-2 rounded-full bg-[var(--gold)] px-5 py-3 text-[#17120a] shadow-2xl shadow-black/30 transition-colors hover:bg-[var(--goldLight)]"
       target="_blank"
       rel="noopener noreferrer"
