@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --bg-dark: #0d0d0d;
+  --bg-card: #1a1a1a;
+  --gold: #c9a752;
+  --gold-light: #d4b866;
+  --text-primary: #f5f5f5;
+  --text-secondary: #a0a0a0;
+
+  /* Keep the existing component tokens working while styles are consolidated. */
+  --bgDark: var(--bg-dark);
+  --bgCard: var(--bg-card);
+  --goldLight: var(--gold-light);
+  --textPrimary: var(--text-primary);
+  --textSecondary: var(--text-secondary);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-card);
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 4px;
+  background: var(--gold);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.section-pad {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+.eyebrow {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.service-card,
+.gallery-tile {
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.service-card:hover,
+.gallery-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px rgb(40 31 15 / 10%);
+}
+
+section[id] {
+  scroll-margin-top: 1.5rem;
+}
+
+@media (max-width: 640px) {
+  .section-pad {
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
+  }
+}
