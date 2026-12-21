@@ -28,11 +28,6 @@ export const salon = {
       { id: "l1", name: "Lash Extensions", description: "Classic, hybrid, and volume extensions" },
       { id: "l2", name: "Lash Lift & Tint", description: "Natural curl and dark tint" },
     ],
-    spa: [
-      { id: "sp1", name: "Swedish Massage", description: "Relaxing full-body massage" },
-      { id: "sp2", name: "Aroma Therapy", description: "Essential oil calming massage" },
-      { id: "sp3", name: "Full Body Spa", description: "Scrub, massage, and steam" },
-    ],
     laser: [
       { id: "lr1", name: "Laser Hair Removal", description: "Painless advanced laser sessions" },
       { id: "lr2", name: "Skin Rejuvenation Laser", description: "Advanced glow and texture treatment" },
@@ -77,4 +72,4 @@ export type GalleryImage = {
   alt: string
 }
 
-export const categories = ["makeup", "hair", "nails", "lashes", "spa", "laser"] as const
+export const categories = ["makeup", "hair", "nails", "lashes", "laser"] as const

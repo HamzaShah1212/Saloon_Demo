@@ -5,8 +5,7 @@ const categories = [
   { key: "hair", label: "Hair & Styling", note: "Cuts, color, and styling.", number: "02" },
   { key: "nails", label: "Nails", note: "Manicure, pedicure, and nail art.", number: "03" },
   { key: "lashes", label: "Lashes", note: "Lash extensions and lifts.", number: "04" },
-  { key: "spa", label: "Spa & Massage", note: "Relax and rejuvenate.", number: "05" },
-  { key: "laser", label: "Laser Treatments", note: "Advanced skincare and laser.", number: "06" },
+  { key: "laser", label: "Laser Treatments", note: "Advanced skincare and laser.", number: "05" },
 ] as const
 
 export function Services() {

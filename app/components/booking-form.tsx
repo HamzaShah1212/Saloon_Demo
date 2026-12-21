@@ -14,7 +14,6 @@ export function BookingForm() {
     { value: "hair", label: "Hair & Styling" },
     { value: "nails", label: "Nails" },
     { value: "lashes", label: "Lashes" },
-    { value: "spa", label: "Spa & Massage" },
     { value: "laser", label: "Laser Treatments" },
   ]
 
