@@ -10,11 +10,12 @@ export function BookingForm() {
   const [time, setTime] = useState("")
 
   const services = [
-    { value: "hair-cut", label: "Hair Cut" },
-    { value: "hair-color", label: "Hair Coloring" },
-    { value: "facial", label: "Facial" },
-    { value: "massage", label: "Swedish Massage" },
-    { value: "bridal", label: "Bridal Package" },
+    { value: "makeup", label: "Makeup" },
+    { value: "hair", label: "Hair & Styling" },
+    { value: "nails", label: "Nails" },
+    { value: "lashes", label: "Lashes" },
+    { value: "spa", label: "Spa & Massage" },
+    { value: "laser", label: "Laser Treatments" },
   ]
 
   const handleSubmit = (e: React.FormEvent) => {

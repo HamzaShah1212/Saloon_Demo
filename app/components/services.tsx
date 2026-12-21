@@ -1,10 +1,12 @@
 import { salon } from "@/config/salon"
 
 const categories = [
-  { key: "hair", label: "Hair & styling", note: "Your look, beautifully considered.", number: "01" },
-  { key: "skin", label: "Skin rituals", note: "A fresh glow, from the inside out.", number: "02" },
-  { key: "spa", label: "Spa & massage", note: "Slow down. Let the day go.", number: "03" },
-  { key: "bridal", label: "Bridal beauty", note: "For a day you’ll remember forever.", number: "04" },
+  { key: "makeup", label: "Makeup", note: "Flawless glam for every occasion.", number: "01" },
+  { key: "hair", label: "Hair & Styling", note: "Cuts, color, and styling.", number: "02" },
+  { key: "nails", label: "Nails", note: "Manicure, pedicure, and nail art.", number: "03" },
+  { key: "lashes", label: "Lashes", note: "Lash extensions and lifts.", number: "04" },
+  { key: "spa", label: "Spa & Massage", note: "Relax and rejuvenate.", number: "05" },
+  { key: "laser", label: "Laser Treatments", note: "Advanced skincare and laser.", number: "06" },
 ] as const
 
 export function Services() {
@@ -15,7 +17,7 @@ export function Services() {
           <div><p className="eyebrow inline-flex rounded-full bg-[#c9a752]/20 px-4 py-2 text-[#765817]">A little something for you</p><h2 className="mt-5 max-w-xl font-serif text-4xl font-medium leading-tight md:text-6xl">Care that feels<br /><span className="italic text-[#8a6824]">like you.</span></h2></div>
           <p className="max-w-sm text-base leading-7 text-[#514839]">From a fresh cut to a full day of unwinding, find your reason to treat yourself.</p>
         </div>
-        <div className="grid gap-4 md:grid-cols-2">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {categories.map(({ key, label, note, number }) => (
             <article key={key} className="service-card rounded-2xl border border-[#c8b78f] border-l-4 border-l-[#c9a752] bg-[#fffdf8] p-6 shadow-[0_10px_30px_rgba(74,54,18,0.08)] md:p-8">
               <div className="flex items-start justify-between"><span className="font-serif text-sm font-semibold text-[#8a6824]">{number}</span><span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#f2e7cc] text-lg text-[#806024]">↗</span></div>
