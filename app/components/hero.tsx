@@ -15,7 +15,7 @@ export function Hero() {
 
       <div className="relative mx-auto w-full max-w-7xl px-6 pb-24 pt-40 md:px-10 md:pb-32">
         <p className="mb-6 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.3em] text-[var(--gold-light)]">
-          <span className="h-px w-10 bg-[var(--gold)]" /> F-6, Islamabad · By appointment
+          <span className="h-px w-10 bg-[var(--gold)]" /> Top City, Islamabad · By appointment
         </p>
         <h1 className="max-w-3xl font-serif text-5xl font-light leading-[1.08] tracking-tight text-white sm:text-6xl md:text-8xl">
           Your moment<br /><span className="italic text-[var(--gold-light)]">to feel radiant.</span>
@@ -31,7 +31,7 @@ export function Hero() {
           <span className="text-[var(--gold-light)]">✦</span> A beauty ritual, made personal
         </div>
       </div>
-      <div className="absolute bottom-10 right-10 hidden text-right text-xs leading-6 text-white/65 md:block">F-6, Islamabad<br />Open daily · 9 AM – 10 PM</div>
+      <div className="absolute bottom-10 right-10 hidden text-right text-xs leading-6 text-white/65 md:block">Top City, Islamabad<br />Open daily · 9 AM – 10 PM</div>
     </section>
   )
 }

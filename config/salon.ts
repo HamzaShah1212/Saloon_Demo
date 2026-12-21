@@ -1,12 +1,12 @@
 export const salon = {
-  name: "Glow Beauty Salon",
-  tagline: "Premium Beauty & Grooming Services",
-  phone: "0310 8197685",
-  whatsapp: "923108197685",
-  address: "F-6, Islamabad, Pakistan",
-  googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=F-6+Islamabad+Pakistan",
-  instagram: "https://instagram.com/f6spa.saloon",
-  facebook: "https://facebook.com/f6spasaloon",
+  name: "SAIRA'S SALON AND SPA",
+  tagline: "Ladies Beauty Salon near Top City",
+  phone: "0334 0103124",
+  whatsapp: "923340103124",
+  address: "Top City, Islamabad, Pakistan",
+  googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Top+City+Islamabad+Pakistan",
+  instagram: "https://instagram.com/sairassalon",
+  facebook: "https://facebook.com/sairassalon",
   openingHours: "Sunday - Thursday: 9 AM - 9 PM\nFriday - Saturday: 10 AM - 10 PM",
   services: {
     hair: [

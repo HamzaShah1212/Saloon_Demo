@@ -3,7 +3,7 @@ const questions = [
   { question: "Can I ask for help choosing a service?", answer: "Absolutely. Send us a message with what you have in mind, and we can help you decide which service to book." },
   { question: "Are the prices on this page final?", answer: "The listed prices are sample guide prices for this demo. Please contact the salon to confirm current rates and any package details." },
   { question: "Do you offer bridal services?", answer: "Bridal makeup, hair, and package options are listed in our services. Please get in touch to discuss your date and the details of your look." },
-  { question: "Where are you located and when are you open?", answer: "We’re in F-6, Islamabad. Sunday to Thursday we’re open 9 AM–9 PM, and Friday to Saturday 10 AM–10 PM." },
+  { question: "Where are you located and when are you open?", answer: "We’re in Top City, Islamabad. Sunday to Thursday we’re open 9 AM–9 PM, and Friday to Saturday 10 AM–10 PM." },
 ]
 
 export function FAQs() {
