@@ -21,12 +21,16 @@ export function Services() {
               <div className="flex items-start justify-between"><span className="font-serif text-sm font-semibold text-[#8a6824]">{number}</span><span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#f2e7cc] text-lg text-[#806024]">↗</span></div>
               <h3 className="mt-7 font-serif text-2xl font-medium md:text-3xl">{label}</h3><p className="mt-2 text-sm text-[#625744]">{note}</p>
               <ul className="mt-6 divide-y divide-[#e5dccb]">
-                {salon.services[key].map((service) => <li key={service.id} className="flex justify-between gap-4 py-3 text-sm font-medium"><span>{service.name}</span><span className="whitespace-nowrap font-semibold text-[#765817]">{service.price}</span></li>)}
+                {salon.services[key].map((service) => (
+                  <li key={service.id} className="py-3.5 text-sm font-medium">
+                    <div className="font-semibold text-[#211b12]">{service.name}</div>
+                    <div className="text-xs text-[#625744] mt-0.5">{service.description}</div>
+                  </li>
+                ))}
               </ul>
             </article>
           ))}
         </div>
-        <p className="mt-5 text-xs text-[#625744]">Prices shown as a guide. Please contact us to confirm availability and current rates.</p>
       </div>
     </section>
   )

@@ -10,11 +10,11 @@ export function BookingForm() {
   const [time, setTime] = useState("")
 
   const services = [
-    { value: "hair-cut", label: "Hair Cut (PKR 800)" },
-    { value: "hair-color", label: "Hair Coloring (PKR 2,500)" },
-    { value: "facial", label: "Facial (PKR 1,500)" },
-    { value: "massage", label: "Swedish Massage (PKR 3,800)" },
-    { value: "bridal", label: "Bridal Package (PKR 15,000)" },
+    { value: "hair-cut", label: "Hair Cut" },
+    { value: "hair-color", label: "Hair Coloring" },
+    { value: "facial", label: "Facial" },
+    { value: "massage", label: "Swedish Massage" },
+    { value: "bridal", label: "Bridal Package" },
   ]
 
   const handleSubmit = (e: React.FormEvent) => {

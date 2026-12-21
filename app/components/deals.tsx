@@ -14,7 +14,7 @@ export function Deals() {
           <p className="eyebrow text-[var(--gold-light)]">The slow-down edit</p>
           <h2 className="mt-5 font-serif text-4xl leading-tight md:text-5xl">Your own little<br /><span className="italic text-[var(--gold-light)]">reset button.</span></h2>
           <p className="mt-5 max-w-md text-sm leading-7 text-white/65">Settle into a restorative massage, then leave feeling lighter. Ask our team about the spa package and make an afternoon of it.</p>
-          <div className="mt-8 flex items-end justify-between border-t border-white/15 pt-6"><div><p className="text-xs uppercase tracking-widest text-white/45">Spa package</p><p className="mt-2 font-serif text-3xl text-[var(--gold-light)]">PKR 7,500</p></div><a href={`https://wa.me/${salon.whatsapp}?text=Hi%2C%20please%20tell%20me%20about%20the%20spa%20package`} target="_blank" rel="noreferrer" className="rounded-full bg-[var(--gold)] px-5 py-3 text-sm font-semibold text-[#17120a] hover:bg-[var(--gold-light)]">Ask us ↗</a></div>
+          <div className="mt-8 flex items-center justify-between border-t border-white/15 pt-6"><div><p className="text-xs uppercase tracking-widest text-white/45">Spa package</p><p className="mt-1 font-serif text-xl text-[var(--gold-light)]">Complete relaxation</p></div><a href={`https://wa.me/${salon.whatsapp}?text=Hi%2C%20please%20tell%20me%20about%20the%20spa%20package`} target="_blank" rel="noreferrer" className="rounded-full bg-[var(--gold)] px-5 py-3 text-sm font-semibold text-[#17120a] hover:bg-[var(--gold-light)]">Ask us ↗</a></div>
         </div>
       </div>
     </section>
